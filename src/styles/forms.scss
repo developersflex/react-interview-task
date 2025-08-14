@@ -1,0 +1,32 @@
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+
+    label {
+      font-size: 0.875rem;
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+      color: #444;
+    }
+
+    &.full {
+      grid-column: 1 / -1;
+    }
+    &.half {
+      grid-column: span 1;
+    }
+    &.third {
+      grid-column: span 1;
+      min-width: 200px;
+    }
+  }
+
+  .form-field__error {
+    color: red;
+  }
+}

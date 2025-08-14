@@ -1,0 +1,27 @@
+.customized-input {
+  height: 32px;
+  background-color: #F5F5F7;
+  border: none;
+  box-shadow: none;
+  font-size: 14px;
+  color: var(--primary-text-color);
+  padding: 8px 10px;
+
+  &::placeholder {
+    color: #E0E0E1;
+  }
+}
+
+.customized-textarea {
+  min-height: 114px;
+  background-color: #F5F5F7;
+  border: none;
+  box-shadow: none;
+  font-size: 14px;
+  color: var(--primary-text-color);
+  padding: 8px 10px;
+
+  &::placeholder {
+    color: #E0E0E1;
+  }
+}

@@ -1,0 +1,110 @@
+.inventory-details {
+  display: flex;
+  gap: 10px;
+  height: 501px;
+
+  &__left-side {
+    width: 347px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px 0 #00000029;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+
+    &-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+
+      .options {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+      }
+
+      .action-buttons {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+      }
+    }
+  }
+
+  &__right-side {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px 0 #00000029;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+
+    &-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      &-search {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        span {
+          cursor: pointer;
+        }
+      }
+    }
+
+    &-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+
+      .inventory-table.p-datatable .p-datatable-tbody > tr > td {
+        color: black;
+        font-weight: 400;
+        padding-left: 20px;
+        text-align: center;
+      }
+
+      .inventory-table.p-datatable .p-datatable-thead > tr > th {
+        padding-left: 20px;
+      }
+
+      .no-service {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100%;
+        gap: 10px;
+
+        &__text {
+          text-align: center;
+
+          &--title {
+            font-weight: 600;
+            font-size: 16px;
+          }
+
+          &--subtitle {
+            font-weight: 400;
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }
+
+  &__right-side-header, &__left-side-header {
+    background-color: #F8F8FA;
+    padding: 11px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    color: var(--primary-text-color)
+  }
+}

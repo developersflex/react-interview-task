@@ -1,0 +1,17 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 10px;
+}
+
+.dashboard__header {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 10px;
+  box-shadow: 0px 1px 4px 0px #00000040;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}

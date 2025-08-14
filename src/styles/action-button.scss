@@ -1,0 +1,31 @@
+.action-button {
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  width: 150px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: white;
+  font-weight: 400;
+  font-size: 14px;
+
+  &__name {
+    width: 100%;
+  }
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 9px;
+    height: 100%;
+
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+}

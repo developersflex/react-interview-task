@@ -1,0 +1,36 @@
+.category-option {
+  height: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  color: var(--primary-text-color);
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 10px;
+  background-color: #F8F8FA;
+
+  span {
+    width: 17px;
+    height: 17px;
+  }
+
+  i {
+    color: white;
+  }
+}
+
+.shed:hover, .shed.active {
+  color: white;
+  background-color: #67AA3C;
+}
+
+.scaffold:hover, .scaffold.active {
+  color: white;
+  background-color: #EFD652;
+}
+
+.shoring:hover, .shoring.active {
+  color: white;
+  background-color: #9640BE;
+}

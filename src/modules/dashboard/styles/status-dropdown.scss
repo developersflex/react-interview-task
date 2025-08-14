@@ -1,0 +1,82 @@
+.status-dropdown {
+  //width: 254px;
+  height: 32px;
+  background-color: #F5F5F7;
+  border: none;
+  box-shadow: none;
+
+  .p-dropdown-label {
+    font-weight: 400;
+    font-size: 14px;
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .p-dropdown-trigger {
+    color: var(--primary-text-color);
+    width: 2rem;
+  }
+
+  .p-placeholder {
+    color: #E0E0E1;
+  }
+}
+
+.status-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  padding-left: 10px;
+  height: 32px;
+  color: var(--primary-text-color);
+  transition: background-color 0.2s ease;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.p-dropdown-item {
+  height: 32px;
+  font-size: 14px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.p-dropdown-item.p-highlight.status-option-completed {
+  background-color: #7AC14D !important;
+  span {
+    color: white !important;
+  }
+}
+
+.p-dropdown-item.p-highlight.status-option-inProgress {
+  background-color: #B3D99B !important;
+  span {
+    color: white !important;
+  }
+}
+
+.p-dropdown-item.p-highlight.status-option-onHold {
+  background-color: #FE4C4A !important;
+  span {
+    color: white !important;
+  }
+}
+
+.p-dropdown-item.p-highlight.status-option-onRoad {
+  background-color: #ECDE7C !important;
+  span {
+    color: white !important;
+  }
+}
+
+
