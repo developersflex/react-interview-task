@@ -1,0 +1,23 @@
+// Home.module.scss
+
+.homeContainer {
+  background: #ededed;
+  min-height: 100vh;
+  padding: 32px 0;
+}
+
+.homeInner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.homeCard {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+  padding: 16px;
+  margin: 0 10px;
+  min-width: 900px;
+  min-height: 600px;
+}
